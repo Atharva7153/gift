@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Shristu ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="stars"></div>
+  <div class="aurora aurora-a"></div>
+  <div class="aurora aurora-b"></div>
+  <div class="confetti-layer" id="confettiLayer"></div>
+
+  <button class="skip-reveal" id="skipReveal" type="button" onclick="skipReveal()">Skip Reveal</button>
+
+  <!-- PAGE CONTAINER -->
+  <div class="pages-container">
+
+    <!-- PAGE 1: HERO -->
+    <div class="page page-active" data-page="1">
+      <div class="page-content">
+        <h1 class="hero-title">For Shristu</h1>
+        <p class="hero-subtitle">Three Years of Friendship ❤️✨</p>
+        <p class="hero-desc">Something I've been wanting to tell you...</p>
+        <div class="page-controls">
+          <button class="page-btn page-btn-next" onclick="nextPage()">next</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 2: INTRO MESSAGE -->
+    <div class="page" data-page="2">
+      <div class="page-content">
+        <div class="page-text">
+          <p class="message-line">Three years… maybe a little more, maybe a little less…</p>
+          <p class="message-line">but honestly, it feels like you've been a part of my life forever now ❤️✨</p>
+          <p class="message-line" style="margin-top: 40px;">So today, let me take a moment to appreciate you,</p>
+          <p class="message-line highlight-text">Shristu 🫶</p>
+        </div>
+        <div class="page-controls">
+          <button class="page-btn page-btn-prev" onclick="prevPage()">← Back</button>
+          <button class="page-btn page-btn-next" onclick="nextPage()">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 3: WHO YOU ARE -->
+    <div class="page" data-page="3">
+      <div class="page-content">
+        <div class="page-text">
+          <p class="message-line">You are genuinely the kind of friend I always wished for.</p>
+          <p class="message-line">You entered my life during one of the worst phases I've ever gone through,</p>
+          <p class="message-line">and I don't think you even realize how much you mattered to me back then 🥹</p>
+          <p class="message-line" style="margin-top: 40px;">You didn't just stay… you helped me heal.</p>
+          <p class="message-line">Little by little, conversation by conversation, laugh by laugh…</p>
+          <p class="message-line highlight-text">you made things lighter for me 🌸</p>
+        </div>
+        <div class="page-controls">
+          <button class="page-btn page-btn-prev" onclick="prevPage()">← Back</button>
+          <button class="page-btn page-btn-next" onclick="nextPage()">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 4: THE JOURNEY -->
+    <div class="page" data-page="4">
+      <div class="page-content">
+        <div class="page-text">
+          <p class="message-line">And when I look back now, I realize something…</p>
+          <p class="message-line">At many points, people left, things changed, bonds faded…</p>
+          <p class="message-line highlight-text">But tu thi ❤️</p>
+          <p class="message-line" style="margin-top: 40px;">We've done so much bakchodi together 😂</p>
+          <p class="message-line">Those late-night talks 🌙, random arguments, weird discussions on the most nonsense topics imaginable 🤦‍♂️🤣…</p>
+          <p class="message-line">but honestly, those are some of my favorite memories now.</p>
+          <p class="message-line" style="margin-top: 40px;">No matter how bad the day was, talking to you somehow made everything feel okay 💫</p>
+        </div>
+        <div class="page-controls">
+          <button class="page-btn page-btn-prev" onclick="prevPage()">← Back</button>
+          <button class="page-btn page-btn-next" onclick="nextPage()">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 5: THE GHOSTING & RETURN -->
+    <div class="page" data-page="5">
+      <div class="page-content">
+        <div class="page-text">
+          <p class="message-line">And yes… the ghosting phase too 👻😭</p>
+          <p class="message-line">Fir wapas aana… but this time with an even stronger bond.</p>
+          <p class="message-line">(Sorry again for disappearing like that 🥲)</p>
+          <p class="message-line" style="margin-top: 40px;">But sach bolu Shristi ji…</p>
+          <p class="message-line highlight-text">You are truly the best person I've ever met online 🌍❤️</p>
+          <p class="message-line" style="margin-top: 40px;">And honestly, having an online friendship that has lasted this long is rare enough already…</p>
+          <p class="message-line">but having this level of trust, comfort, understanding, and connection?</p>
+          <p class="message-line highlight-text">That's even rarer 🫂✨</p>
+        </div>
+        <div class="page-controls">
+          <button class="page-btn page-btn-prev" onclick="prevPage()">← Back</button>
+          <button class="page-btn page-btn-next" onclick="nextPage()">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 6: HOW RARE WE ARE -->
+    <div class="page" data-page="6">
+      <div class="page-content">
+        <div class="page-text">
+          <p class="message-line">People might laugh hearing</p>
+          <p class="message-line">"3 saal purani online friendship" 😂</p>
+          <p class="message-line">"Aur upar se ek ladki se" 💀</p>
+          <p class="message-line">Rarest of the rare case fr 😭</p>
+          <p class="message-line" style="margin-top: 40px;">But somehow… against all odds…</p>
+          <p class="message-line highlight-text">here we are, still together, still talking, still being idiots together 🤍</p>
+          <p class="message-line" style="margin-top: 40px;">For me, this friendship means a lot…</p>
+          <p class="message-line">probably more than I can properly express 🫶</p>
+        </div>
+        <div class="page-controls">
+          <button class="page-btn page-btn-prev" onclick="prevPage()">← Back</button>
+          <button class="page-btn page-btn-next" onclick="nextPage()">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 7: WHAT YOU MEAN TO ME -->
+    <div class="page" data-page="7">
+      <div class="page-content">
+        <div class="page-text">
+          <p class="message-line">Daily tujhse baat karna,</p>
+          <p class="message-line">random bakchodi karna,</p>
+          <p class="message-line">memes share karna,</p>
+          <p class="message-line">stupid discussions karna…</p>
+          <p class="message-line" style="margin-top: 30px;">it has become such an important part of my life 🌸</p>
+          <p class="message-line" style="margin-top: 40px;">Sach me,</p>
+          <p class="message-line highlight-text">attachment ho gayi hai tujhse 🥹</p>
+          <p class="message-line" style="margin-top: 40px;">And honestly…</p>
+          <p class="message-line highlight-text">you are one of the most important people in my life ❤️</p>
+        </div>
+        <div class="page-controls">
+          <button class="page-btn page-btn-prev" onclick="prevPage()">← Back</button>
+          <button class="page-btn page-btn-next" onclick="nextPage()">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 8: PHOTO -->
+    <div class="page" data-page="8">
+      <div class="page-content photo-content">
+        <h2 class="photo-title">Our Polaroid Stack 📸✨</h2>
+        <p class="photo-caption photo-instruction">Drag the cards around and make your own memory board.</p>
+        <div class="polaroid-stage" id="polaroidStage">
+          <div class="polaroid-card draggable" data-rotate="-7" style="left: 8%; top: 8%; z-index: 2;">
+            <div class="photo-frame">
+              <img src="WhatsApp Image 2026-05-07 at 11.24.16 PM.jpeg" alt="Us together">
+            </div>
+            <p class="photo-caption">Our favorite frame 💕</p>
+          </div>
+          <div class="polaroid-card draggable note-card" data-rotate="5" style="left: 52%; top: 14%; z-index: 3;">
+            <p class="note-title">Late Night Lore 🌙</p>
+            <p class="note-body">Random topics + endless bakchodi = best memories.</p>
+          </div>
+          <div class="polaroid-card draggable note-card" data-rotate="-3" style="left: 26%; top: 52%; z-index: 4;">
+            <p class="note-title">Still Us ❤️</p>
+            <p class="note-body">Against all odds, still talking, still laughing, still here.</p>
+          </div>
+        </div>
+        <div class="page-controls">
+          <button class="page-btn page-btn-prev" onclick="prevPage()">← Back</button>
+          <button class="page-btn page-btn-next" onclick="nextPage()">Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 9: FINAL MESSAGE -->
+    <div class="page" data-page="9">
+      <div class="page-content final-content">
+        <div class="page-text">
+          <p class="message-line">Thank you for staying.</p>
+          <p class="message-line">Thank you for understanding me.</p>
+          <p class="message-line highlight-text">Thank you for being you 🌷</p>
+          <p class="message-line" style="margin-top: 60px; font-size: 1.8rem; font-family: 'Great Vibes', cursive;">I love you so much, Shristu ❤️🫂✨</p>
+          <p class="message-line" style="margin-top: 30px;">Miss you a lot..</p>
+        </div>
+
+        <div class="share-card" id="shareCard">
+          <p class="share-title">3 Years Of Us</p>
+          <p class="share-subtitle">Still talking. Still healing. Still idiots together.</p>
+          <p class="share-sign">For Shristu ❤️</p>
+          <p class="share-from">from Atharva Sharma</p>
+        </div>
+
+        <div class="page-controls">
+          <button class="page-btn page-btn-prev" onclick="prevPage()">← Back</button>
+          <button class="page-btn" onclick="downloadCard()">Download Card</button>
+          <button class="page-btn page-btn-end" onclick="restart()">Restart ↻</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- PAGE INDICATOR -->
+  <div class="page-indicator" id="pageIndicator">
+    <span class="current-page">1</span> / <span class="total-pages">9</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
